@@ -1,0 +1,12 @@
+dao/IssueDAO.class
+dao/UserDAO.class
+model/Book.class
+controller/LoginServlet.class
+model/User.class
+dao/BookDAO.class
+controller/RegisterServlet.class
+util/DBConnection.class
+controller/BookServlet.class
+controller/LogoutServlet.class
+model/Issue.class
+controller/IssueServlet.class
